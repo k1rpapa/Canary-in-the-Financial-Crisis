@@ -1,9 +1,9 @@
 {
   "overallLevel": "ORANGE",
   "overallScore": 75,
-  "lastUpdated": "2026-12-01 02:45:54 JST",
+  "lastUpdated": "2026-12-01 17:05:45 JST",
   "activeAlerts": [
-    "🚨 HYG Put/Call Ratio is at RED level (3.01x)"
+    "🚨 HYG Put/Call Ratio is at RED level (8395.0x)"
   ],
   "indicators": {
     "realtime": {
@@ -14,25 +14,21 @@
           "description": "Junk Bond to Investment Grade",
           "value": 0.74,
           "previousValue": 0.74,
-          "change": 0.41,
+          "change": 0.23,
           "unit": "x",
           "level": "GREEN",
           "history": [
             {
-              "date": "11/10",
-              "value": 0.73
-            },
-            {
               "date": "11/11",
-              "value": 0.74
+              "value": 0.73
             },
             {
               "date": "11/12",
-              "value": 0.73
+              "value": 0.74
             },
             {
               "date": "11/13",
-              "value": 0.73
+              "value": 0.74
             },
             {
               "date": "11/14",
@@ -40,11 +36,11 @@
             },
             {
               "date": "11/15",
-              "value": 0.74
+              "value": 0.73
             },
             {
               "date": "11/16",
-              "value": 0.74
+              "value": 0.73
             },
             {
               "date": "11/17",
@@ -52,7 +48,7 @@
             },
             {
               "date": "11/18",
-              "value": 0.74
+              "value": 0.73
             },
             {
               "date": "11/19",
@@ -64,7 +60,7 @@
             },
             {
               "date": "11/21",
-              "value": 0.74
+              "value": 0.73
             },
             {
               "date": "11/22",
@@ -96,6 +92,10 @@
             },
             {
               "date": "11/29",
+              "value": 0.74
+            },
+            {
+              "date": "11/30",
               "value": 0.74
             }
           ]
@@ -106,14 +106,10 @@
           "description": "Junk Bond vs Long-Term Treasury",
           "value": 0.94,
           "previousValue": 0.94,
-          "change": 0.12,
+          "change": -0.33,
           "unit": "x",
           "level": "GREEN",
           "history": [
-            {
-              "date": "11/10",
-              "value": 0.95
-            },
             {
               "date": "11/11",
               "value": 0.94
@@ -136,7 +132,7 @@
             },
             {
               "date": "11/16",
-              "value": 0.95
+              "value": 0.94
             },
             {
               "date": "11/17",
@@ -164,7 +160,7 @@
             },
             {
               "date": "11/23",
-              "value": 0.95
+              "value": 0.94
             },
             {
               "date": "11/24",
@@ -176,11 +172,11 @@
             },
             {
               "date": "11/26",
-              "value": 0.95
+              "value": 0.94
             },
             {
               "date": "11/27",
-              "value": 0.95
+              "value": 0.94
             },
             {
               "date": "11/28",
@@ -188,6 +184,10 @@
             },
             {
               "date": "11/29",
+              "value": 0.94
+            },
+            {
+              "date": "11/30",
               "value": 0.94
             }
           ]
@@ -196,91 +196,91 @@
           "id": "hyg-put-call",
           "name": "HYG Put/Call Ratio",
           "description": "Options market hedging demand",
-          "value": 3.01,
-          "previousValue": 2.86,
+          "value": 8395.0,
+          "previousValue": 7975.25,
           "change": 5.26,
           "unit": "x",
           "level": "RED",
           "history": [
             {
-              "date": "11/10",
-              "value": 2.86
-            },
-            {
               "date": "11/11",
-              "value": 2.86
+              "value": 7991.02
             },
             {
               "date": "11/12",
-              "value": 2.88
+              "value": 8000.24
             },
             {
               "date": "11/13",
-              "value": 2.88
+              "value": 8035.4
             },
             {
               "date": "11/14",
-              "value": 2.89
+              "value": 8050.84
             },
             {
               "date": "11/15",
-              "value": 2.89
+              "value": 8066.07
             },
             {
               "date": "11/16",
-              "value": 2.91
+              "value": 8087.96
             },
             {
               "date": "11/17",
-              "value": 2.91
+              "value": 8115.09
             },
             {
               "date": "11/18",
-              "value": 2.92
+              "value": 8112.1
             },
             {
               "date": "11/19",
-              "value": 2.92
+              "value": 8164.76
             },
             {
               "date": "11/20",
-              "value": 2.94
+              "value": 8160.31
             },
             {
               "date": "11/21",
-              "value": 2.95
+              "value": 8184.2
             },
             {
               "date": "11/22",
-              "value": 2.95
+              "value": 8209.79
             },
             {
               "date": "11/23",
-              "value": 2.96
+              "value": 8260.29
             },
             {
               "date": "11/24",
-              "value": 2.97
+              "value": 8244.55
             },
             {
               "date": "11/25",
-              "value": 2.98
+              "value": 8271.58
             },
             {
               "date": "11/26",
-              "value": 2.98
+              "value": 8323.1
             },
             {
               "date": "11/27",
-              "value": 2.99
+              "value": 8313.65
             },
             {
               "date": "11/28",
-              "value": 3.01
+              "value": 8337.76
             },
             {
               "date": "11/29",
-              "value": 3.01
+              "value": 8388.49
+            },
+            {
+              "date": "11/30",
+              "value": 8395.0
             }
           ]
         }
@@ -292,14 +292,10 @@
           "description": "Real economy vs Safe haven",
           "value": 0.1,
           "previousValue": 0.1,
-          "change": -1.94,
+          "change": -1.48,
           "unit": "x",
           "level": "YELLOW",
           "history": [
-            {
-              "date": "11/10",
-              "value": 0.1
-            },
             {
               "date": "11/11",
               "value": 0.1
@@ -374,6 +370,10 @@
             },
             {
               "date": "11/29",
+              "value": 0.1
+            },
+            {
+              "date": "11/30",
               "value": 0.1
             }
           ]
@@ -384,14 +384,10 @@
           "description": "Capital flight to physical asset",
           "value": 0.45,
           "previousValue": 0.46,
-          "change": -0.83,
+          "change": -1.07,
           "unit": "x",
           "level": "GREEN",
           "history": [
-            {
-              "date": "11/10",
-              "value": 0.46
-            },
             {
               "date": "11/11",
               "value": 0.46
@@ -430,7 +426,7 @@
             },
             {
               "date": "11/20",
-              "value": 0.45
+              "value": 0.46
             },
             {
               "date": "11/21",
@@ -438,11 +434,11 @@
             },
             {
               "date": "11/22",
-              "value": 0.45
+              "value": 0.46
             },
             {
               "date": "11/23",
-              "value": 0.46
+              "value": 0.45
             },
             {
               "date": "11/24",
@@ -466,6 +462,10 @@
             },
             {
               "date": "11/29",
+              "value": 0.45
+            },
+            {
+              "date": "11/30",
               "value": 0.45
             }
           ]
@@ -476,91 +476,91 @@
           "id": "kre",
           "name": "KRE Regional Bank ETF",
           "description": "Banking sector health",
-          "value": 69.83,
+          "value": 69.42,
           "previousValue": 70.68,
-          "change": -1.2,
+          "change": -1.78,
           "unit": "USD",
           "level": "YELLOW",
           "history": [
             {
-              "date": "11/10",
-              "value": 70.6
-            },
-            {
               "date": "11/11",
-              "value": 70.56
+              "value": 70.84
             },
             {
               "date": "11/12",
-              "value": 70.46
+              "value": 70.61
             },
             {
               "date": "11/13",
-              "value": 70.65
+              "value": 70.43
             },
             {
               "date": "11/14",
-              "value": 70.49
+              "value": 70.35
             },
             {
               "date": "11/15",
-              "value": 70.53
+              "value": 70.55
             },
             {
               "date": "11/16",
-              "value": 70.48
+              "value": 70.31
             },
             {
               "date": "11/17",
-              "value": 70.42
+              "value": 70.33
             },
             {
               "date": "11/18",
-              "value": 70.49
+              "value": 70.15
             },
             {
               "date": "11/19",
-              "value": 70.19
+              "value": 70.28
             },
             {
               "date": "11/20",
-              "value": 70.24
+              "value": 70.1
             },
             {
               "date": "11/21",
-              "value": 70.36
+              "value": 70.09
             },
             {
               "date": "11/22",
-              "value": 70.14
+              "value": 69.96
             },
             {
               "date": "11/23",
-              "value": 70.03
+              "value": 69.72
             },
             {
               "date": "11/24",
-              "value": 69.91
+              "value": 69.76
             },
             {
               "date": "11/25",
-              "value": 69.92
+              "value": 69.75
             },
             {
               "date": "11/26",
-              "value": 69.81
-            },
-            {
-              "date": "11/27",
               "value": 69.85
             },
             {
+              "date": "11/27",
+              "value": 69.54
+            },
+            {
               "date": "11/28",
-              "value": 69.71
+              "value": 69.46
             },
             {
               "date": "11/29",
-              "value": 69.83
+              "value": 69.41
+            },
+            {
+              "date": "11/30",
+              "value": 69.42
             }
           ]
         }
@@ -578,51 +578,51 @@
         "level": "RED",
         "history": [
           {
-            "date": "11/18",
-            "value": -8.2
-          },
-          {
             "date": "11/19",
-            "value": -8.5
+            "value": -8.18
           },
           {
             "date": "11/20",
-            "value": -8.79
+            "value": -8.47
           },
           {
             "date": "11/21",
-            "value": -9.07
+            "value": -8.81
           },
           {
             "date": "11/22",
-            "value": -9.35
+            "value": -9.08
           },
           {
             "date": "11/23",
-            "value": -9.66
+            "value": -9.34
           },
           {
             "date": "11/24",
-            "value": -9.97
+            "value": -9.65
           },
           {
             "date": "11/25",
-            "value": -10.25
+            "value": -9.97
           },
           {
             "date": "11/26",
-            "value": -10.52
+            "value": -10.26
           },
           {
             "date": "11/27",
-            "value": -10.81
+            "value": -10.51
           },
           {
             "date": "11/28",
-            "value": -11.12
+            "value": -10.81
           },
           {
             "date": "11/29",
+            "value": -11.08
+          },
+          {
+            "date": "11/30",
             "value": -11.4
           }
         ]
@@ -638,51 +638,51 @@
         "level": "ORANGE",
         "history": [
           {
-            "date": "11/18",
-            "value": 1417.79
-          },
-          {
             "date": "11/19",
-            "value": 1418.59
+            "value": 1422.17
           },
           {
             "date": "11/20",
-            "value": 1413.39
+            "value": 1418.38
           },
           {
             "date": "11/21",
-            "value": 1413.91
+            "value": 1417.88
           },
           {
             "date": "11/22",
-            "value": 1407.75
+            "value": 1410.71
           },
           {
             "date": "11/23",
-            "value": 1405.63
+            "value": 1411.67
           },
           {
             "date": "11/24",
-            "value": 1406.42
+            "value": 1410.53
           },
           {
             "date": "11/25",
-            "value": 1405.03
+            "value": 1409.82
           },
           {
             "date": "11/26",
-            "value": 1402.65
+            "value": 1401.51
           },
           {
             "date": "11/27",
-            "value": 1402.25
+            "value": 1401.85
           },
           {
             "date": "11/28",
-            "value": 1394.88
+            "value": 1401.2
           },
           {
             "date": "11/29",
+            "value": 1395.91
+          },
+          {
+            "date": "11/30",
             "value": 1395
           }
         ]
@@ -690,13 +690,13 @@
     ]
   },
   "aiAnalysis": {
-    "summary": "現在の金融市場は、一部の指標で安定が見られるものの、信用市場における警戒感が急速に高まっています。特にハイイールド債のHYGプット/コール比率が大幅に上昇し「RED」レベルに達しており、今後のクレジット市場の悪化を示唆。さらに、地域銀行ETF（KRE）の継続的な下落は、銀行部門の健全性に対する懸念を裏付けています。マクロ指標には安定した部分もありますが、これらの信用・銀行部門のシグナルは、潜在的な信用収縮や金融危機へのシステミックリスクが「WARNING」レベルにあることを示しています。",
-    "riskLevel": "WARNING",
+    "summary": "高利回り債市場ではプット/コール比率が「RED」レベルに達し、ヘッジ需要が急増しており、信用収縮リスクの増大を示唆しています。地方銀行ETF（KRE）の継続的な下落も金融システムへのストレスが続いていることを示唆。「YELLOW」レベルの銅/金比率が実体経済の減速を示唆する中、全体的なシステミックリスクは「HIGH ALERT」に評価されます。",
+    "riskLevel": "HIGH ALERT",
     "keyFactors": [
-      "HYGプット/コール比率の急上昇による信用リスク増大",
-      "地域銀行ETF（KRE）の下落傾向による銀行部門の脆弱性",
-      "経済成長指標（銅/金比率）の警戒レベル"
+      "高利回り債市場におけるヘッジ需要の急増",
+      "米地方銀行セクターの継続的な下落",
+      "実体経済の減速を示唆するマクロ指標の低迷"
     ],
-    "timestamp": "2026-12-01 02:46:03 JST"
+    "timestamp": "2026-12-01 17:05:56 JST"
   }
 }
