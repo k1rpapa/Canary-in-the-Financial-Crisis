@@ -1,7 +1,7 @@
 {
   "overallLevel": "ORANGE",
   "overallScore": 75,
-  "lastUpdated": "2026-12-05 21:55:38 JST",
+  "lastUpdated": "2026-12-06 06:01:58 JST",
   "activeAlerts": [
     "🚨 HYG Put/Call Ratio is at RED level (2.84x)",
     "🚨 Gold / S&P500 Ratio is at ORANGE level (0.48x)"
@@ -15,7 +15,7 @@
           "description": "Junk Bond to Investment Grade",
           "value": 0.74,
           "previousValue": 0.74,
-          "change": -0.31,
+          "change": -0.24,
           "unit": "x",
           "level": "GREEN",
           "history": [
@@ -107,13 +107,13 @@
           "description": "Junk Bond vs Long-Term Treasury",
           "value": 0.95,
           "previousValue": 0.96,
-          "change": -0.95,
+          "change": -0.87,
           "unit": "x",
           "level": "GREEN",
           "history": [
             {
               "date": "11/15",
-              "value": 0.96
+              "value": 0.95
             },
             {
               "date": "11/16",
@@ -141,11 +141,11 @@
             },
             {
               "date": "11/22",
-              "value": 0.96
+              "value": 0.95
             },
             {
               "date": "11/23",
-              "value": 0.96
+              "value": 0.95
             },
             {
               "date": "11/24",
@@ -205,11 +205,11 @@
           "history": [
             {
               "date": "11/15",
-              "value": 2.7
+              "value": 2.69
             },
             {
               "date": "11/16",
-              "value": 2.7
+              "value": 2.71
             },
             {
               "date": "11/17",
@@ -225,15 +225,15 @@
             },
             {
               "date": "11/20",
-              "value": 2.74
+              "value": 2.73
             },
             {
               "date": "11/21",
-              "value": 2.75
+              "value": 2.74
             },
             {
               "date": "11/22",
-              "value": 2.74
+              "value": 2.75
             },
             {
               "date": "11/23",
@@ -249,7 +249,7 @@
             },
             {
               "date": "11/26",
-              "value": 2.78
+              "value": 2.77
             },
             {
               "date": "11/27",
@@ -257,7 +257,7 @@
             },
             {
               "date": "11/28",
-              "value": 2.79
+              "value": 2.8
             },
             {
               "date": "11/29",
@@ -265,7 +265,7 @@
             },
             {
               "date": "11/30",
-              "value": 2.82
+              "value": 2.81
             },
             {
               "date": "12/01",
@@ -273,11 +273,11 @@
             },
             {
               "date": "12/02",
-              "value": 2.83
+              "value": 2.82
             },
             {
               "date": "12/03",
-              "value": 2.83
+              "value": 2.84
             },
             {
               "date": "12/04",
@@ -403,7 +403,7 @@
             },
             {
               "date": "11/18",
-              "value": 0.46
+              "value": 0.47
             },
             {
               "date": "11/19",
@@ -459,7 +459,7 @@
             },
             {
               "date": "12/02",
-              "value": 0.47
+              "value": 0.48
             },
             {
               "date": "12/03",
@@ -485,79 +485,79 @@
           "history": [
             {
               "date": "11/15",
-              "value": 67.05
+              "value": 67.06
             },
             {
               "date": "11/16",
-              "value": 66.89
+              "value": 67.18
             },
             {
               "date": "11/17",
-              "value": 67.09
+              "value": 66.96
             },
             {
               "date": "11/18",
-              "value": 67.15
+              "value": 66.87
             },
             {
               "date": "11/19",
-              "value": 67.03
-            },
-            {
-              "date": "11/20",
-              "value": 67.03
-            },
-            {
-              "date": "11/21",
-              "value": 66.94
-            },
-            {
-              "date": "11/22",
               "value": 66.82
             },
             {
+              "date": "11/20",
+              "value": 66.82
+            },
+            {
+              "date": "11/21",
+              "value": 66.99
+            },
+            {
+              "date": "11/22",
+              "value": 67.05
+            },
+            {
               "date": "11/23",
-              "value": 66.81
+              "value": 66.82
             },
             {
               "date": "11/24",
-              "value": 66.97
-            },
-            {
-              "date": "11/25",
               "value": 66.92
             },
             {
-              "date": "11/26",
-              "value": 66.75
-            },
-            {
-              "date": "11/27",
-              "value": 66.91
-            },
-            {
-              "date": "11/28",
-              "value": 67.01
-            },
-            {
-              "date": "11/29",
-              "value": 66.97
-            },
-            {
-              "date": "11/30",
+              "date": "11/25",
               "value": 66.89
             },
             {
+              "date": "11/26",
+              "value": 67.01
+            },
+            {
+              "date": "11/27",
+              "value": 66.95
+            },
+            {
+              "date": "11/28",
+              "value": 66.78
+            },
+            {
+              "date": "11/29",
+              "value": 66.84
+            },
+            {
+              "date": "11/30",
+              "value": 66.92
+            },
+            {
               "date": "12/01",
-              "value": 66.71
+              "value": 66.77
             },
             {
               "date": "12/02",
-              "value": 66.81
+              "value": 66.83
             },
             {
               "date": "12/03",
-              "value": 66.78
+              "value": 66.77
             },
             {
               "date": "12/04",
@@ -580,15 +580,15 @@
         "history": [
           {
             "date": "11/23",
-            "value": -8.19
+            "value": -8.2
           },
           {
             "date": "11/24",
-            "value": -8.49
+            "value": -8.48
           },
           {
             "date": "11/25",
-            "value": -8.78
+            "value": -8.79
           },
           {
             "date": "11/26",
@@ -600,7 +600,7 @@
           },
           {
             "date": "11/28",
-            "value": -9.66
+            "value": -9.64
           },
           {
             "date": "11/29",
@@ -608,19 +608,19 @@
           },
           {
             "date": "11/30",
-            "value": -10.26
+            "value": -10.24
           },
           {
             "date": "12/01",
-            "value": -10.51
+            "value": -10.54
           },
           {
             "date": "12/02",
-            "value": -10.81
+            "value": -10.82
           },
           {
             "date": "12/03",
-            "value": -11.12
+            "value": -11.11
           },
           {
             "date": "12/04",
@@ -640,47 +640,47 @@
         "history": [
           {
             "date": "11/23",
-            "value": 1417.04
+            "value": 1417.44
           },
           {
             "date": "11/24",
-            "value": 1418.47
+            "value": 1420.37
           },
           {
             "date": "11/25",
-            "value": 1413.36
+            "value": 1414.76
           },
           {
             "date": "11/26",
-            "value": 1416.16
+            "value": 1413.46
           },
           {
             "date": "11/27",
-            "value": 1413.13
+            "value": 1408.0
           },
           {
             "date": "11/28",
-            "value": 1411.52
+            "value": 1412.02
           },
           {
             "date": "11/29",
-            "value": 1408.63
+            "value": 1408.45
           },
           {
             "date": "11/30",
-            "value": 1402.04
+            "value": 1405.42
           },
           {
             "date": "12/01",
-            "value": 1404.72
+            "value": 1401.6
           },
           {
             "date": "12/02",
-            "value": 1400.54
+            "value": 1402.65
           },
           {
             "date": "12/03",
-            "value": 1398.69
+            "value": 1394.53
           },
           {
             "date": "12/04",
@@ -696,6 +696,6 @@
     "keyFactors": [
       "API連携エラー"
     ],
-    "timestamp": "2026-12-05 21:55:39 JST"
+    "timestamp": "2026-12-06 06:01:59 JST"
   }
 }
